@@ -1,17 +1,19 @@
+// Simone Domenick //
 <!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
     <title>Hello World Website</title>
     <script>
-        function function-name() {
-            // >>> put a prompt here, ask the user for a new name <<< 
-            // Use document.getElementById("your id").textContent = .... to change the level 1 header to say something new
+        function changeName() {
+           let newName = prompt("Enter a name: ");
+            document.getElementById("greeting").textContent = "Hello, " + newName + "!";
+        
         }
     </script>
 </head>
 <body>
-    <h1 id="your-id-here">Hello, World!</h1>
-    <button onclick="function-name()">label-on-button</button>
+    <h1 id="greeting">Hello, World!</h1>
+    <button onclick="changeName()">Change Name Here</button>
 </body>
 </html>
